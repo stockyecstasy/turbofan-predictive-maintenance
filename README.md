@@ -1,1 +1,2 @@
 # turbofan-predictive-maintenance
+Predicting the remaining useful life of turbofan engines from sensor data (NASA C-MAPSS), turning those predictions into a cost-based maintenance policy, and serving the model as an API on AWS.

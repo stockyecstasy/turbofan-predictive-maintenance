@@ -1,6 +1,8 @@
 import pandas as pd
 
 COLS = ["unit", "cycle", "op1", "op2", "op3"] + [f"s{i}" for i in range(1, 22)]
+DROP = ["s1", "s5", "s6", "s10", "s16", "s18", "s19"]
+SENSORS = [c for c in COLS if c.startswith("s") and c not in DROP]
 
 
 def load(path):
